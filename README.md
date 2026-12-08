@@ -2,6 +2,9 @@
 
 My CIS 579 final project using SUMO, SUMO-RL, and Stable-Baselines3 DQN to control a four-way traffic intersection.
 
+<img width="1837" height="1047" alt="image" src="https://github.com/user-attachments/assets/67724070-0591-46e2-a0ea-e2e0d9782566" />
+
+
 The goal of the project is to determine whether a DQN adaptive traffic-signal controller can reduce congestion compared to a normal fixed-time traffic light, when traffic demand changes.
 
 ## Project idea
