@@ -1,0 +1,4 @@
+scenario,timesteps,seed,model_file
+medium,100000,42,/home/alec-kr/Downloads/adaptive-traffic-signal-rl-final/models/dqn_medium_100000_seed42.zip
+medium,100000,123,/home/alec-kr/Downloads/adaptive-traffic-signal-rl-final/models/dqn_medium_100000_seed123.zip
+medium,100000,456,/home/alec-kr/Downloads/adaptive-traffic-signal-rl-final/models/dqn_medium_100000_seed456.zip

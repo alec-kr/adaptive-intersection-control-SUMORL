@@ -1,0 +1,6 @@
+eclipse-sumo==1.28.0
+sumo-rl==1.4.5
+stable-baselines3[extra]==2.9.2
+pandas>=2.2,<3.0
+numpy>=2.0,<3.0
+matplotlib>=3.9,<4.0
